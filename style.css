@@ -1,0 +1,617 @@
+/* Global Reset and Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #282828;
+}
+
+/* --------------------------------- */
+/* 1. NAV BAR STYLING */
+/* --------------------------------- */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 100px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    z-index: 100;
+    position: relative;
+    height: 80px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-section img {
+    height: 58px;
+    width: 71px;
+    margin-right: 5px;
+}
+
+.company-info {
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.company-info .company-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #282828;
+}
+
+.company-info .tagline {
+    font-size: 12px;
+    color: #282828;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #282828;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    background-color: #FA1239;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px rgba(151, 150, 150, 0.5);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #282828;
+}
+
+/* --------------------------------- */
+/* 2. MOBILE SLIDE MENU */
+/* --------------------------------- */
+.mobile-nav {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100%;
+    background-color: #FFE3E8;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+}
+
+.mobile-nav.open {
+    right: 0;
+}
+
+.mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.close-menu {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #FA1239;
+}
+
+.mobile-nav-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mobile-nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+}
+
+.mobile-nav-links a.home_link,
+.mobile-nav-links a.home_link .menu-icon {
+    color: #FA1239;
+}
+
+.menu-icon {
+    margin-right: 10px;
+    font-size: 18px;
+    color: #000;
+    width: 25px;
+    text-align: center;
+}
+
+.contact-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #FA1239;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+
+/* --------------------------------- */
+/* 3. HERO SECTION STYLING */
+/* --------------------------------- */
+.hero-section {
+    background: linear-gradient(to right, #FECDD5 0%, #FFE2E7 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-container {
+    max-width: 1440px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    gap: 40px;
+    height: auto;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+    padding-bottom: 83px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: #282828;
+    font-weight: 800;
+}
+
+.hero-content h1 span {
+    color: #FA1239;
+    text-decoration-thickness: 4px;
+    text-decoration-color: #FA1239;
+    text-underline-offset: 5px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #000;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-resume {
+    background-color: #fff;
+    color: #FA1239;
+    border: 2px solid #FA1239;
+}
+
+.btn-contact {
+    background-color: #FA1239;
+    color: #fff;
+}
+
+.hero-image-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+    z-index: 3;
+    min-height: 100%;
+    height: 100%;
+}
+
+.hero-image {
+    max-width: 100%;
+    max-height: 600px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    position: absolute;
+    bottom: 0;
+}
+
+.rating-card,
+.counter-card {
+    background-color: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    font-weight: 700;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+}
+
+.rating-card {
+    bottom: 120px;
+    left: 20px;
+    min-width: 250px;
+}
+
+.counter-card {
+    bottom: 30px;
+    right: 0;
+    min-width: 200px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.rating-card .score {
+    font-size: 24px;
+    color: #333;
+    margin-right: 5px;
+}
+
+.rating-card .stars {
+    color: #ffc107;
+    margin-right: 10px;
+}
+
+.rating-card .text {
+    font-size: 14px;
+    color: #555;
+    font-weight: 600;
+}
+
+.counter-card i {
+    font-size: 24px;
+    color: #FA1239;
+    margin-right: 10px;
+}
+
+.counter-card .count-line {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.counter-card .count {
+    font-size: 20px;
+    color: #333;
+}
+
+.counter-card .label {
+    font-size: 14px;
+    color: #555;
+    font-weight: 600;
+}
+
+.mobile-buttons {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    align-items: center;
+}
+
+.features-section {
+    padding: 80px 50px;
+    text-align: center;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.features-header {
+    margin-bottom: 50px;
+    padding: 0 15%;
+}
+
+.features-header .tag {
+    display: inline-block;
+    background-color: #FFE3E7;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.features-header h2 {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1.6;
+    height: 60px;
+}
+
+.features-header .highlight {
+    color: #FA1239;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding-top: 50px;
+}
+
+.feature-card {
+    height: 450px;
+    width: 298px;
+    background-color: #fff;
+    padding: 30px 10px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid #eee;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card img {
+    height: 200px;
+    margin-bottom: 20px;
+    display: block;
+    align-items: center;
+    display: flex;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    font-weight: 550;
+    margin-bottom: 10px;
+    min-height: 48px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+
+/* Desktop Specific Adjustments (1025px and above) */
+@media (min-width: 1025px) {
+    .hero-section {
+        padding-top: 180px;
+    }
+
+    .hero-container {
+        align-items: center;
+    }
+}
+
+/* Tablet and below (up to 1024px) */
+@media (max-width: 1024px) {
+
+    /* Navbar Mobile Adjustments */
+    .navbar {
+        height: auto;
+        padding: 10px 20px;
+    }
+
+    .logo-section img {
+        height: 34px;
+        width: 38px;
+    }
+
+    .company-info .company-name {
+        font-size: 14px;
+    }
+
+    .company-info .tagline {
+        font-size: 10px;
+    }
+
+    .nav-links,
+    .nav-btn {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .mobile-nav {
+        display: flex;
+    }
+
+    /* HERO SECTION MOBILE ADJUSTMENTS */
+    .hero-section {
+        min-height: auto;
+        padding-top: 50px;
+        align-items: flex-start;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        padding: 0 20px;
+        align-items: center;
+        height: auto;
+    }
+
+    .hero-content {
+        order: 1;
+        text-align: center;
+        max-width: 100%;
+        padding-bottom: 30px;
+        margin-bottom: 0;
+    }
+
+    .hero-image-container {
+        order: 2;
+        width: 100%;
+        min-height: 250px;
+        margin: 0;
+        height: auto;
+        align-items: center;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        height: auto;
+        max-height: none;
+        position: relative;
+        bottom: 0;
+        margin-bottom: 0px;
+    }
+
+    .hero-buttons.desktop-buttons {
+        display: none;
+    }
+
+    .mobile-buttons {
+        display: flex;
+    }
+
+    .mobile-buttons .hero-btn {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .rating-card {
+        bottom: 5px;
+        left: 5%;
+        min-width: 150px;
+        padding: 10px 15px;
+    }
+
+    .counter-card {
+        bottom: 5px;
+        right: 5%;
+        min-width: 150px;
+        padding: 10px 15px;
+    }
+
+    .rating-card .score {
+        font-size: 18px;
+    }
+
+    .rating-card .text {
+        font-size: 11px;
+    }
+
+    .counter-card .count {
+        font-size: 16px;
+    }
+
+    .counter-card .label {
+        font-size: 10px;
+    }
+
+    /* FEATURES SECTION MOBILE ADJUSTMENTS */
+    .features-section {
+        padding: 50px 35px;
+        align-items: center;
+    }
+
+    .features-header {
+        padding: 0;
+    }
+
+    .features-header h2 {
+        font-size: 24px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .feature-card {
+        text-align: center;
+        width: 100%;
+        height: auto;
+    }
+
+    .feature-card img {
+        margin: 0 auto 15px;
+    }
+
+    .feature-card h3 {
+        min-height: auto;
+    }
+}
+
+/* Specific adjustment for Mobile View (375px or less) */
+@media (max-width: 400px) {
+    .features-header h2 {
+        font-size: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+}
+
+/* Ensure mobile nav is always hidden on desktop */
+@media (min-width: 769px) {
+    .mobile-nav {
+        display: none;
+    }
+}
